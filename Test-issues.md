@@ -1,4 +1,4 @@
-Test Issues
+_Test Issues_
 
 **AIForAbsoluteBegineer**
 
@@ -53,6 +53,37 @@ Test Issues
 <img width="1650" height="837" alt="image" src="https://github.com/user-attachments/assets/84af82fd-c8bf-42b8-b0c5-975e5416e3bf" />
 
 13.In Module 4 there are much space on page.
+
+_Test Issues_
+
+**ChatGPT&Claud**
+
+<img width="1650" height="837" alt="image" src="https://github.com/user-attachments/assets/d4bb7852-aa90-4669-8f11-919733e70266" />
+
+1.Here Symbols are missing
+
+<img width="1650" height="830" alt="image" src="https://github.com/user-attachments/assets/7cb18262-4e3c-495a-a71f-13b96f80e796" />
+
+2.When we Click on the master Claude Code it navigates to different course other than Master Claude Code
+
+<img width="1650" height="841" alt="image" src="https://github.com/user-attachments/assets/87dfd847-e951-49b7-b891-79f92efb67ad" />
+
+3.This Course are seen 
+
+<img width="1650" height="837" alt="image" src="https://github.com/user-attachments/assets/ec3264f8-c028-4441-8a8e-a4dfa95c5e24" />
+
+4.Titles of the section is not highlighted as Bold
+
+<img width="1650" height="845" alt="image" src="https://github.com/user-attachments/assets/53cc4763-cbb9-4315-bd3c-9b9cfb5122fd" />
+
+5.These Text colums are not equally distributed on Page
+
+<img width="1650" height="833" alt="image" src="https://github.com/user-attachments/assets/9634d68e-e82b-40d8-8853-963e2427bdb2" />
+
+6.For Writing of Review & Rating, there is no scope
+
+
+
 
 
 
