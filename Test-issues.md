@@ -82,6 +82,45 @@ _Test Issues_
 
 6.For Writing of Review & Rating, there is no scope
 
+_Test Issues_
+
+**PromptEnggCheetSheet**
+
+<img width="1650" height="833" alt="image" src="https://github.com/user-attachments/assets/f7872020-8116-44c4-b9ec-f01d281f24dd" />
+
+1.Here Copy Button is missing
+
+<img width="1650" height="835" alt="image" src="https://github.com/user-attachments/assets/06d11bd9-36fa-49a3-ac95-aa90486f13ad" />
+
+2.Next and Previous Buttons are missing in each Module
+
+_Test Issues_
+
+**AIForEveryDayWork**
+
+<img width="1650" height="838" alt="image" src="https://github.com/user-attachments/assets/f8f062d5-bae9-4940-9ef1-b011696175a3" />
+
+1.This Comparison should be Display in Large Fonts.
+
+<img width="1650" height="837" alt="image" src="https://github.com/user-attachments/assets/db44a78c-c07c-47ff-9b03-6e5177cf0753" />
+
+2.This Flow chart should be in Large Font for Better Visibility
+
+<img width="1650" height="836" alt="image" src="https://github.com/user-attachments/assets/907bc0b1-ba8c-4d29-99cf-df3a3421bdd5" />
+
+3.This Flow chart should be in Large Font for Better Visibility
+
+<img width="1650" height="836" alt="image" src="https://github.com/user-attachments/assets/3dbf6c56-ad61-4876-bc58-cccd5737d559" />
+
+4.This diagram should me in large size for better visibility and also in middle of the page
+
+<img width="1650" height="840" alt="image" src="https://github.com/user-attachments/assets/fa8416d5-1d6d-4826-8cc9-25e76878d394" />
+
+5.This Flow chart should be in Large Font for Better Visibility
+
+
+
+
 
 
 
