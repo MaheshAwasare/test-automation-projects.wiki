@@ -230,6 +230,30 @@ _Test Issues_
 5.The Price Reel Section is collaps with each other
 
 
+_Test Issues_
+
+**AIForInteriorDesigner(Paid_Course)**
+
+<img width="1650" height="833" alt="image" src="https://github.com/user-attachments/assets/d8266d42-5993-4d72-adfa-40b02463091f" />
+
+1.Information or Text written in the Box is not clearly visible or readable. And this type of diagram present in almost every module
+
+<img width="1650" height="835" alt="image" src="https://github.com/user-attachments/assets/1233239d-bed2-48fa-905a-a9434393c102" />
+
+2.In Challenge, User is not getting any clear idea abot the answer
+
+<img width="1650" height="832" alt="image" src="https://github.com/user-attachments/assets/bd28ba65-2cf6-42b8-8713-3ca0b80eca26" />
+
+3.This symbol is not as in other module, here the outline of Green and Blue color is missing
+
+<img width="1650" height="836" alt="image" src="https://github.com/user-attachments/assets/3bd6036d-df83-4330-90ca-4053d7953a1a" />
+
+4.Text in the main Black Box is Overlap with each other
+
+<img width="1650" height="843" alt="image" src="https://github.com/user-attachments/assets/92ffed4f-247e-41b1-b907-0956e0e01ba1" />
+
+5.Copy Button is fail to copy the Prompt
+
 
 
 
