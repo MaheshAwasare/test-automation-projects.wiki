@@ -50,4 +50,42 @@ _**TestIssues**_
 
 12.This Prompt is Not fully Seen on the the mobile screen 
 
+<img width="566" height="1258" alt="image" src="https://github.com/user-attachments/assets/854ca3cb-0f32-4fcc-bea3-f9fbb0c94c21" />
+
+13.Next and previous buttond missing in the course prompt engineering cheet sheet module 1
+
+<img width="629" height="1400" alt="image" src="https://github.com/user-attachments/assets/18c1a5b8-b94d-4dc1-a939-d1f819fd0791" />
+
+14.Next and previous buttons are missing in AI for job seeker course
+
+<img width="636" height="1412" alt="image" src="https://github.com/user-attachments/assets/789773f5-0f11-4528-8922-b6f81cc26f8c" />
+
+15.Prompts are not shown full on mobile screen in AI for Students and job seeker in module 2
+
+<img width="628" height="1395" alt="image" src="https://github.com/user-attachments/assets/1f9e5341-19c4-40dc-a50c-20be42b825fa" />
+
+16.Text lies outside the box in the Diagram
+
+<img width="636" height="1413" alt="image" src="https://github.com/user-attachments/assets/27fe0c24-404e-48ed-937c-a8510328cebf" />
+
+17.Text should be in the circle only in Course AI for students and job seeker module 12
+
+<img width="632" height="1405" alt="image" src="https://github.com/user-attachments/assets/66765077-69a7-4257-a71c-53fd7c67cb4b" />
+
+18.Boxes overlaps in the course Before you code module 1
+
+<img width="637" height="1416" alt="image" src="https://github.com/user-attachments/assets/c6057b03-2b72-4b2a-9991-f06a070bd676" />
+
+19.In challenge section user is not going to perform the order action as the drop up and drop down arrows are missing in Course Before you Code and module 1
+
+<img width="638" height="1419" alt="image" src="https://github.com/user-attachments/assets/4854f2eb-a76b-48de-9a1a-39979f1f361f" />
+
+20.Check answer not working - Before you code module 1
+
+<img width="634" height="1410" alt="image" src="https://github.com/user-attachments/assets/fae1c26a-6a74-4aaa-b1dc-77051a6032a3" />
+
+21.Price Tag overlaps with Reel Section
+
+
+
 
